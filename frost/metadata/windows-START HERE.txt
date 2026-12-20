@@ -1,0 +1,10 @@
+HEXMask Frost Free Static
+
+1. Extract this ZIP into its own permanent user folder. Keep Scheme and Extras together.
+2. Open Windows Settings → Mouse → Additional mouse settings → Pointers.
+3. Select a role, Browse to the matching file in Scheme, and repeat using Cursor map.csv.
+4. Save As using the unique name HEXMask Frost Free Static, then Apply. Extras are optional manual replacements.
+5. To uninstall, choose another scheme and apply it; delete this saved scheme, then its folder.
+No registry script or elevation required. Location and Person roles intentionally not mapped.
+New static Windows export from the exact Free Linux master, not a historic Windows master. Wait and Progress use the first supplied frame at each size; the Linux edition retains the original short loops.
+Adapted from HexMask's original artwork, CC BY 4.0. Color and halo treatment changed on derivatives.

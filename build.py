@@ -8,7 +8,7 @@ from PIL import Image
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("edition", choices=("essential",))
+    p.add_argument("edition", choices=("essential", "frost"))
     p.add_argument("output", type=Path, help="new output directory")
     p.add_argument("--verify", action="store_true", help="require exact distributed file hashes")
     a = p.parse_args()
